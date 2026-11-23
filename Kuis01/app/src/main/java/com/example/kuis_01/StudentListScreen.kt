@@ -201,8 +201,8 @@ fun StudentItem(student: Student, onEdit: () -> Unit, onDelete: () -> Unit) {
             Spacer(modifier = Modifier.width(16.dp))
             
             Column(modifier = Modifier.weight(1f)) {
-                Text(text = student.name, fontWeight = FontWeight.Bold, fontSize = 16.sp)
-                Text(text = "NIM: ${student.nim}", color = Color.Gray, fontSize = 14.sp)
+                Text(text = student.name, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = Color.Black)
+                Text(text = "NIM: ${student.nim}", color = Color.DarkGray, fontSize = 14.sp)
                 Text(text = student.programStudi, color = Color.Gray, fontSize = 14.sp)
             }
             
